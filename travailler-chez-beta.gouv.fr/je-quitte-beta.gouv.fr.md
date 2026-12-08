@@ -2,7 +2,7 @@
 description: >-
   Tu quittes une équipe, une startup ou un incubateur qui fait partie du réseau
   beta.gouv.fr ? Cette page est prévue pour t'aider à te désembarquer
-  correctement de ton équipe produit etde la communauté.
+  correctement de ton équipe produit et de la communauté.
 ---
 
 # 🚪 Quitter beta.gouv.fr
