@@ -128,7 +128,7 @@ Pour synchroniser avec le calendrier de votre téléphone Android, vous pouvez i
 
 |              |                                                                                                            |
 | ------------ | ---------------------------------------------------------------------------------------------------------- |
-| URL          | messagerie.beta.gouv.fr                                                                                    |
+| URL          | messagerie.numerique.fr                                                                                    |
 | utilisateur  | prenom.nom\[.ext]@beta.gouv.fr                                                                             |
 | mot de passe | [mot de passe applicatif dédié](https://docs.numerique.gouv.fr/docs/18098492-d5a0-498c-80dd-600e7027318c/) |
 
