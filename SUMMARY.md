@@ -380,7 +380,7 @@
     * [Embarquer des intrapreneurs en investigation](lancer-un-service-numerique-dans-mon-administration/je-souhaite-lancer-une-startup-detat/journee-de-selection/embarquer-les-intras-en-investigation.md)
 * [👨‍🔬 Créer un incubateur de services numériques](lancer-un-service-numerique/gerer-son-incubateur.md)
 
-## Nous contacter
+## <i class="fa-address-book">:address-book:</i> Nous contacter
 
 * [Besoin d'aide ?](nous-contacter/besoin-daide.md)
 

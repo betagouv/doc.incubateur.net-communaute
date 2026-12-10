@@ -10,7 +10,7 @@ hidden: true
 
 ## 🧑🏽‍💻 Comment réaliser ta demande ?
 
-*   **Complétez** [**ce formulaire**](https://fichiers.numerique.gouv.fr/explorer/items/files/734ffa0f-2818-4b6c-ad07-a4c08b71bbfb) **et envoyez le par mail** au moins 7 jours ouvrés avant votre date d'arrivée souhaitée **à votre référent ISN/DINUM**, c'est-à-dire un membre de l'équipe ISN/DINUM avec qui vous êtes régulièrement en contact et qui vient souvent à Ségur.
+*   **Complétez** [**ce formulaire**](https://espace-membre.beta.gouv.fr/demandes/segur/acces) **et envoyez le par mail** au moins 7 jours ouvrés avant votre date d'arrivée souhaitée **à votre référent ISN/DINUM**, c'est-à-dire un membre de l'équipe ISN/DINUM avec qui vous êtes régulièrement en contact et qui vient souvent à Ségur.
 
     **Ne pas modifier les lignes 6 (N° de salles), 7 (adresse mail), 15 (numéro de bdc chorus), 17 (détail sur la photo), 18 (signataire habilité).**\
     **Ne pas indiquer une date de validité de plus d'un an !**\
@@ -26,7 +26,7 @@ Les badges sont produits à Ségur mais **inutile d'aller le chercher toi-même.
 
 ## ✨ Que faire tant que je n'ai pas de badge ?
 
-Tu dois remplir[ ce formulaire de demande d'accès](https://tally.so/r/w8AJjP) pour qu'un membre de l'équipe animation puisse la traiter.\
+Tu dois remplir[ ce formulaire de demande d'accès](https://espace-membre.beta.gouv.fr/demandes/segur/acces) pour qu'un membre de l'équipe animation puisse la traiter.\
 \
 **Attention : toute demande réalisée moins de 24h avant la date de venue souhaitée ne pourra être traitée.**
 
