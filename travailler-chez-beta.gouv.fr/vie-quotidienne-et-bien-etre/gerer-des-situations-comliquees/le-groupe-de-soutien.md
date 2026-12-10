@@ -1,6 +1,6 @@
 # Le groupe de soutien
 
-Une équipe de bénévoles (agent.e.s et freelances) appartenant à la communauté beta.gouv.fr ont formé un groupe de soutien. Les membres du groupe de soutien sont actuellement : _Amel Alili, Caroline Lawson, Denis Baudot, Mélodie Dahi, Emmanuel Gaillot, Olivier Boudou et Marine Purson._
+Une équipe de bénévoles (agent.e.s et freelances) appartenant à la communauté beta.gouv.fr ont formé un groupe de soutien. Les membres du groupe de soutien sont actuellement : _Amel Alili, Caroline Lawson, Denis Baudot, Mélodie Dahi, Emmanuel Gaillot et Olivier Boudou._
 
 ### 🎯 Objectif du groupe
 
