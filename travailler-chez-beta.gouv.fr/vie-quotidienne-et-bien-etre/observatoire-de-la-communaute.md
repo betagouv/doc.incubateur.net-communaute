@@ -8,7 +8,7 @@ description: >-
 
 ## Méthodologie et enjeux
 
-Chaque **semestre**, l'équipe animation beta.gouv.fr interroge l’ensemble de la communauté beta.gouv.fr pour mesurer et comprendre le niveau d'**engagement**, de **bien-être**, d'**appartenance ressentie** de ses membres.
+Chaque **année**, l'équipe animation beta.gouv.fr interroge l’ensemble de la communauté beta.gouv.fr pour mesurer et comprendre le niveau d'**engagement**, de **bien-être**, d'**appartenance ressentie** de ses membres.
 
 ### Pourquoi suivre le climat de la communauté ?
 
@@ -26,7 +26,7 @@ La méthodologie demeure la même depuis la création du sondage afin de permett
 
 #### Périmètre et fréquence
 
-* Questionnaire envoyé **tous les 6 mois** à l’ensemble de la communauté.
+* Questionnaire envoyé **tous les ans** à l’ensemble de la communauté.
 * Échantillon ouvert : tous les membres peuvent répondre.
 * 1 seule réponse par membre.
 * Toutes les réponses collectées sont strictement **anonymes**. L'enjeu d'analyse se situe uniquement au niveau collectif. Il n'y a aucun moyen pour les analystes d'identifier les membres répondants.
@@ -52,10 +52,8 @@ L'équipe collabore comme suit :
 
 ## Résultats et analyse
 
-Les résultats et l'analyse associés sont présentés tous les semestres lors d'un webinaire de la communauté.
+Les résultats et l'analyse associés sont présentés tous les ans lors d'un webinaire de la communauté.
 
-Voici le support de présentation pour la dernière enquête (_Novembre 2025_)
-
-{% embed url="https://docs.google.com/presentation/d/1gqDiixGZVHa7zaPP0K92iyYbXFXexizmYkcLoyQKs0c/edit?slide=id.g3af8b7e03db_2_30#slide=id.g3af8b7e03db_2_30" %}
+Voici le support de [présentation pour la dernière enquête](https://fichiers.numerique.gouv.fr/wopi/ef5997aa-cff9-41c4-81d6-d3b14b1da9ba) (_Novembre 2026_)
 
 👋 Si tu as la moindre question à ce sujet, tu peux envoyer un mail à `contact@beta.gouv.fr.`
