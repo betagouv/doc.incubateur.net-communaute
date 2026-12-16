@@ -2,6 +2,7 @@
 description: >-
   SI tu es intra d'un service au sein du réseau beta.gouv.fr, tu peux bénéficier
   d'un accompagnement pour mieux appréhender ton rôle de manager.
+hidden: true
 ---
 
 # Coaching RH : Clinique des situations difficiles

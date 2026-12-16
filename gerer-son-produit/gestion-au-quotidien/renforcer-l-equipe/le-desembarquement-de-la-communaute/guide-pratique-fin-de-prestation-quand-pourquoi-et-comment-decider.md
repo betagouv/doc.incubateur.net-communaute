@@ -195,19 +195,6 @@ Les individus acceptent mieux une décision difficile lorsque trois conditions s
 * [ ] Lance la checklist de désembarquement : depuis l'espace membre, déclenche le parcours structuré de sortie en mettant à jour la date de sortie.
 * [ ] Reste disponible : la période de transition est critique. Assure-toi que le prestataire peut te joindre pour les questions de passation.
 
-## Vous n'êtes pas seul·e : le rôle du coach RH
-
-Prendre une décision de fin de mission, surtout dans les cas complexes, n'est pas forcément un exercice solitaire. L'équipe animation de beta.gouv.fr met à ta disposition un dispositif de [coaching RH](https://doc.incubateur.net/communaute/travailler-chez-beta.gouv.fr/vie-quotidienne-et-bien-etre/gerer-des-situations-comliquees/coaching-rh-clinique-des-situations-difficiles) spécifiquement conçu pour accompagner les intrapreneur·es dans ces situations.
-
-Le·a coach RH intervient comme un espace de réflexion confidentiel et bienveillant pour t'aider à :
-
-* clarifier ta lecture de la situation et distinguer les signaux objectifs des perceptions subjectives ;
-* préparer la conversation de fin de mission avec des mots justes et une posture adaptée ;
-* gérer les cas particulièrement sensibles : conflits interpersonnels, fin de mission collective, prestataire en difficulté personnelle ;
-* construire une stratégie collective de désembarquement lorsque plusieurs prestataires partent en même temps.
-
-**Format proposé :** 45 minutes de coaching initial, puis des rendez-vous de suivi adaptés à la complexité de la situation.
-
 {% hint style="info" %}
 Tu peux prendre un [RDV de coaching RH directement ici](https://rdv.anct.gouv.fr/prendre_rdv?departement=\&public_link_organisation_id=1463).
 {% endhint %}

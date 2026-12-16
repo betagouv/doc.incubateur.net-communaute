@@ -41,7 +41,7 @@ Le parcours de pilotage repose sur 5 étapes :
 
 En cas de reconduction, une nouvelle boucle de pilotage s'ouvre. En cas d'arrêt, tu bascules sur le [parcours de désembarquement](https://doc.incubateur.net/communaute/gerer-son-produit/renforcer-l-equipe/le-desembarquement-de-la-communaute).
 
-Pour t'aider dans le pilotage tu peux solliciter, en fonction des étapes et la nature de tes interrogations : ton coach, un référent métier du même métier que ton prestataire, ton incubateur, l'entreprise titulaire de ton marché public, ou l'équipe animation de beta.gouv.fr via le [coaching RH](https://doc.incubateur.net/communaute/travailler-chez-beta.gouv.fr/vie-quotidienne-et-bien-etre/gerer-des-situations-comliquees/coaching-rh-clinique-des-situations-difficiles#qui-se-charge-danimer-ce-programme) si la situation est difficile.
+Pour t'aider dans le pilotage tu peux solliciter, en fonction des étapes et la nature de tes interrogations : ton coach, un référent métier du même métier que ton prestataire, ton incubateur, l'entreprise titulaire de ton marché public.
 
 {% hint style="info" %}
 Le pilotage de tes prestataires est porté par toi. C'est toi qui fixes la cadence des rituels, qui donnes les retours, qui décides quand un doute doit être objectivé par un tiers. Le prestataire a un rôle actif (livrer au standard, documenter, signaler tôt un blocage), mais l'initiative du cadre t'appartient.
@@ -83,7 +83,6 @@ Le pilotage de tes prestataires est porté par toi. C'est toi qui fixes la caden
 * Formaliser le doute par écrit, avec des faits datés, plutôt que de le laisser flotter
 * Le nommer au prochain point individuel, avant qu'il ne devienne une décision
 * Si le doute est technique et que tu ne peux pas le trancher, demander une vérification externe (coach, référent technique, pair du même métier)
-* Solliciter le [coaching RH](https://doc.incubateur.net/communaute/travailler-chez-beta.gouv.fr/vie-quotidienne-et-bien-etre/gerer-des-situations-comliquees/coaching-rh-clinique-des-situations-difficiles#qui-se-charge-danimer-ce-programme) si la situation est relationnelle ou si elle se durcit
 
 #### Avant la décision de fin de cycle
 
@@ -115,4 +114,3 @@ Les [marchés](https://doc.incubateur.net/communaute/gerer-son-produit/gestion-a
 
 * [**Ton coach**](https://doc.incubateur.net/communaute/travailler-chez-beta.gouv.fr/les-differents-metiers/coach.e#postures-et-redevabilites-des-coachs), qui intervient via le marché de mentorat et détecte potentiellement un problème de pilotage avec toi.
 * [**Faire appel à un référent métier**](https://doc.incubateur.net/communaute/solliciter-et-contribuer-a-la-communaute/je-sollicite-de-laide-transverse/laide-au-recrutement-des-referents-metiers#id-4.-comment-faire-appel-aux-referents)**.** Un pair du même métier que ton prestataire est l'appui le plus efficace quand le doute porte sur la qualité technique d'un livrable que tu ne peux pas évaluer seul·e.
-* [**Solliciter un coaching RH**](https://doc.incubateur.net/communaute/travailler-chez-beta.gouv.fr/vie-quotidienne-et-bien-etre/gerer-des-situations-comliquees/coaching-rh-clinique-des-situations-difficiles#pourquoi-ce-programme)**.** Animé par un coach RH, ce programme a notamment pour objectif de te donner des clés concrètes pour préparer une conversation difficile, objectiver un doute, ou gérer une situation individuelle ou collective qui se dégrade.

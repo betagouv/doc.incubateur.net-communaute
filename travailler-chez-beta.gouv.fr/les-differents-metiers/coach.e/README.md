@@ -13,11 +13,9 @@ Chez [beta.gouv.fr](http://beta.gouv.fr), les coachs sont chargés de mettre en 
 * Partager leurs expertises sur l’accompagnement de services numériques :
   * s’assurer que l’équipe est focalisée sur l’impact sur les usagers et la politique publique ;
   * Aider l’équipe à choisir les bons outils et méthodes pour atteindre ses objectifs.
-* S’assurer que les standards de [beta.gouv.fr](http://beta.gouv.fr) soient respectés et revus régulièrement :&#x20;
+* S’assurer que les standards de [beta.gouv.fr](http://beta.gouv.fr) soient respectés et revus régulièrement :
   * revoir au moins une fois par an le respect des standards : [https://standards.beta.gouv.fr/](https://standards.beta.gouv.fr/) ;
   * assurer l'application des standards (matrice d'impact, fiche produit à jour, trame de comité d'investissement, etc.) et, éventuellement, participer à leur évolution.
-
-
 
 {% hint style="info" %}
 Lecture conseillée pour approfondir le rôle du coach : “[cartographie de pratiques de coaching à beta.gouv.fr](https://docs.google.com/presentation/d/1zmik_ehpR7MGRA1pyZgCru4XoPdZ-9oX/edit?usp=sharing\&ouid=104063848801394146355\&rtpof=true\&sd=true)”.
@@ -27,7 +25,7 @@ Lecture conseillée pour approfondir le rôle du coach : “[cartographie de pra
 
 En complément et pour bien comprendre le cadre normatif, il convient également de s'appuyer sur cet extrait du cahier des charges du marché « Mentorat et animation de communautés pour l’incubateur de services numériques de la DINUM et le réseau [beta.gouv.fr](http://beta.gouv.fr) » (lot 1, notifié en septembre 2024, jusque septembre 2028).
 
-> Le premier lot a pour objectif d’aider la DINUM et ses partenaires à **accompagner, à travers des prestations de mentorat, les agents publics** en charge de services numériques publics pilotés en mode produit :&#x20;
+> Le premier lot a pour objectif d’aider la DINUM et ses partenaires à **accompagner, à travers des prestations de mentorat, les agents publics** en charge de services numériques publics pilotés en mode produit :
 >
 > * **vers plus de qualité et d’impact** de leurs produits, et
 > * **vers plus d’autonomie** dans la construction et la gestion de ces produits et de leurs équipes.
@@ -38,7 +36,7 @@ En complément et pour bien comprendre le cadre normatif, il convient également
 
 ***
 
-## **Postures et redevabilités des coachs**&#x20;
+## **Postures et redevabilités des coachs**
 
 Les coachs **doivent faire avec** et **apprendre aux personnes accompagnées à faire** et non faire à leur place.
 
@@ -51,7 +49,7 @@ Les coachs sont membres des équipes à part entière mais redevables auprès de
 
 ***
 
-## Durée et niveau d'intervention des coachs&#x20;
+## Durée et niveau d'intervention des coachs
 
 #### Durée d'une mission
 
@@ -67,7 +65,7 @@ Afin de maintenir un point de vue extérieur et le recul nécessaire pour un acc
 
 Voici les usages en terme d'engagement pour un·e coach en fonction de la phase de la startup d'État :
 
-<table><thead><tr><th>Phase</th><th width="149">Nombre de jours maximum sur la période</th><th>Nombre de jours moyen par semaine (avec lissage des variations)</th><th width="155.140625">Implication</th><th>But</th></tr></thead><tbody><tr><td><a href="../../../gerer-son-produit/la-vie-du-produit/investigation/">Investigation</a></td><td>20 jours sur 9 semaines</td><td>2 jours</td><td>Régulière</td><td>Accompagner l'intrapreneur·e pour le rendre autonome</td></tr><tr><td><a href="../../../gerer-son-produit/la-vie-du-produit/construction/">Construction</a></td><td><ul><li>40 jours sur les 6 premiers mois de construction</li><li>25 jours sur 6 mois après les 6 premiers mois de construction</li></ul></td><td><p></p><ul><li>2 jours par semaine sur les 6 premiers mois de construction</li><li>1 jours par semaine sur 6 mois après les 6 premiers mois de construction</li></ul></td><td><ul><li>Régulière</li><li>Décroissante</li></ul></td><td>Accompagner la création d'une équipe et son autonomisation</td></tr><tr><td><a href="../../../gerer-son-produit/la-vie-du-produit/acceleration/">Accélération</a></td><td><p>25 jours</p><p>sur 6 mois</p></td><td>1 jour</td><td>Décroissante</td><td>Accompagner l'équipe pour l'aider à accélérer</td></tr><tr><td><a href="../../../gerer-son-produit/la-vie-du-produit/perennisation/">Pérennisation</a></td><td><p>15 jours</p><p>sur 6 mois</p></td><td>1 jour</td><td>Régulière</td><td>Accompagner l'équipe et l'administration d'accueil</td></tr></tbody></table>
+<table><thead><tr><th>Phase</th><th width="149">Nombre de jours maximum sur la période</th><th>Nombre de jours moyen par semaine (avec lissage des variations)</th><th width="155.140625">Implication</th><th>But</th></tr></thead><tbody><tr><td><a href="../../../gerer-son-produit/la-vie-du-produit/investigation/">Investigation</a></td><td>20 jours sur 9 semaines</td><td>2 jours</td><td>Régulière</td><td>Accompagner l'intrapreneur·e pour le rendre autonome</td></tr><tr><td><a href="../../../gerer-son-produit/la-vie-du-produit/construction/">Construction</a></td><td><ul><li>40 jours sur les 6 premiers mois de construction</li><li>25 jours sur 6 mois après les 6 premiers mois de construction</li></ul></td><td><ul><li>2 jours par semaine sur les 6 premiers mois de construction</li><li>1 jours par semaine sur 6 mois après les 6 premiers mois de construction</li></ul></td><td><ul><li>Régulière</li><li>Décroissante</li></ul></td><td>Accompagner la création d'une équipe et son autonomisation</td></tr><tr><td><a href="../../../gerer-son-produit/la-vie-du-produit/acceleration/">Accélération</a></td><td><p>25 jours</p><p>sur 6 mois</p></td><td>1 jour</td><td>Décroissante</td><td>Accompagner l'équipe pour l'aider à accélérer</td></tr><tr><td><a href="../../../gerer-son-produit/la-vie-du-produit/perennisation/">Pérennisation</a></td><td><p>15 jours</p><p>sur 6 mois</p></td><td>1 jour</td><td>Régulière</td><td>Accompagner l'équipe et l'administration d'accueil</td></tr></tbody></table>
 
 Une implication régulière signifie que le·la coach sera présent de façon continue tout au long de la mission.
 
@@ -99,11 +97,11 @@ Comme tout nouveau membre de la communauté (et c'est encore plus vrai en l'esp�
 
 ⚠️ Les coachs sont redevables de leurs livrables à la fois auprès de l’intrapreneur·e et de l’incubateur. Ils·elles doivent en assumer pleinement la responsabilité, être en mesure d’en rendre compte, et accepter d’être challengés par l’incubateur, qui en valide — ou non — la conformité et la qualité.
 
-Le cahier des charges du **marché interministériel de mentorat** (2024 - 2028) définit les attentes vis à vis des coachs (ou mentors) en termes de livrables :&#x20;
+Le cahier des charges du **marché interministériel de mentorat** (2024 - 2028) définit les attentes vis à vis des coachs (ou mentors) en termes de livrables :
 
-> **Pour les prestations  en phase d'investigations**
+> **Pour les prestations en phase d'investigations**
 >
-> L’objectif du mentor est d’aider l’agent ou l’équipe accompagnée à produire les livrables suivants en suivant les standards de qualité du programme beta.gouv.fr  :
+> L’objectif du mentor est d’aider l’agent ou l’équipe accompagnée à produire les livrables suivants en suivant les standards de qualité du programme beta.gouv.fr :
 >
 > * Présentation finale au comité d’investissement comprenant la synthèse du problème à résoudre, les résultats du travail d’investigation et notamment les apprentissages des entretiens utilisateurs, les propositions de suites, l’évaluation des moyens nécessaires ;
 > * Fiche produit sur le site de beta.gouv.fr rappelant le problème, la solution et la stratégie de croissance incrémentale.
@@ -116,7 +114,7 @@ Le cahier des charges du **marché interministériel de mentorat** (2024 - 2028)
 >
 > **Pour les prestations d'accompagnement dans la gestion opérationnelle d'une startup d'Etat**
 >
-> L’objectif du mentor est d’aider l’agent ou l’équipe accompagnée à construire, accélérer et/ou pérenniser le service numérique objet de l’accompagnement :&#x20;
+> L’objectif du mentor est d’aider l’agent ou l’équipe accompagnée à construire, accélérer et/ou pérenniser le service numérique objet de l’accompagnement :
 >
 > * Sessions de mentorat sur une phase 6 mois dans le but d’assurer la montée en compétences des agents publics selon la grille de compétence annexée au CCTP ;
 > * Accompagnement à la mise en ligne et à l’amélioration continue du produit numérique ;
@@ -129,7 +127,7 @@ Le cahier des charges du **marché interministériel de mentorat** (2024 - 2028)
 >
 > L’objectif du mentor est de donner les clefs aux équipes accompagnées pour qu’elle soit en mesure de produire les éléments de documentation nécessaires à la conformité et à la pérennisation du service numérique. Ces éléments peuvent concerner tous les sujets liés aux standards beta.gouv.fr, notamment : transparence, respect de la vie privée, sécurité, accessibilité, open source, open data, partage de données.
 >
->> \
+> \
 > Le mentor produit en fin de mission un bilan synthétique pour 10 sessions d’accompagnement et fournit à l’entité bénéficiaire les supports utilisés dans le cadre de l’accompagnement.
 
 Ces attentes peuvent être précisées et complétées dans l'expression de besoins.
@@ -140,7 +138,7 @@ Ces attentes peuvent être précisées et complétées dans l'expression de beso
 
 Dans la majorité des cas, les coachs ont une expérience entrepreneuriale : ils·elles savent lancer et déployer un produit. Ils·elles maitrisent, au moins a minima, une grande partie des compétences attendues dans une équipe produit (tech, design, bizdev, politique, etc.). Ils·elles ont du vécu et savent gérer des situations complexes.
 
-Cet extrait du cahier des charges du marché interministériel précise les compétences attendues pour les prestations de coaching :&#x20;
+Cet extrait du cahier des charges du marché interministériel précise les compétences attendues pour les prestations de coaching :
 
 > Les prestations décrites dans ce marché nécessitent :
 >
@@ -149,7 +147,7 @@ Cet extrait du cahier des charges du marché interministériel précise les comp
 > * Pour les produits à fort potentiel d’impact ou particulièrement complexes, **une expérience entrepreneuriale dans la création de services en mode produit** : définition d’un modèle économique, identification d’une adéquation produit-marché, définition des indicateurs clés de performance ou métriques d’impact, prise de risque, travail en équipe resserrée et autonome, préparation de comités d’investissement et levée de fonds
 > * Une connaissance ou une curiosité pour l’environnement administratif et l’innovation dans le secteur public
 
-En complément, les coachs s'appuient également sur des compétences dans les domaines suivants :&#x20;
+En complément, les coachs s'appuient également sur des compétences dans les domaines suivants :
 
 * **Design de produit numérique :** sourcer les demandes d’évolutions des usagers (entretiens usagers, outils de centralisation des demandes).
 * **Déploiement :** pitch, écoute terrain, préparer des comités d'investissement, marketing, etc.
@@ -158,13 +156,3 @@ En complément, les coachs s'appuient également sur des compétences dans les d
 {% hint style="info" %}
 **Besoin d'aide pour affiner ou renforcer l'une de ces compétences ?** Tu peux participer [aux rituels et événements de la communauté](../../../decouvrir-beta.gouv.fr/la-communaute/les-rituels/) ou poser des questions sur le canal Tchap [Entraide-communauté](https://tchap.gouv.fr/#/room/!FznvyqtGVRlsGHcLVE:agent.dinum.tchap.gouv.fr).
 {% endhint %}
-
-***
-
-## **Quelles aides pour les coachs ?**
-
-**Un**·**e coach ne peut pas tout faire**. Il est même parfois pertinent de choisir une aide extérieure pour prendre du recul sur les situations humaines critiques ou les prises de décision difficiles.
-
-Pour répondre à cet enjeu, beta.gouv.fr propose un [coaching RH (clinique des situations difficiles)](https://doc.incubateur.net/communaute/travailler-chez-beta.gouv.fr/vie-quotidienne-et-bien-etre/gerer-des-situations-comliquees/coaching-rh-clinique-des-situations-difficiles) : cette offre d'accompagnement s'adresse aux intras et a pour objectif de leur apporter des **clés concrètes** pour mieux gérer les situations collectives et améliorer le fonctionnement de leurs équipes.
-
-***

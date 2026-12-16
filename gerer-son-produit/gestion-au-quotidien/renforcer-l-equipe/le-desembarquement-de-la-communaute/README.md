@@ -30,7 +30,7 @@ Le parcours de désembarquement repose sur 4 phases :
 3. Exécuter la checklist (opérationnel, outillage)
 4. Clôturer proprement (sortie effective, collecte de feedback)
 
-Pour t'aider dans l'organisation d'un désembarquement tu peux solliciter en fonction des étapes : ton incubateur, l'entreprise titulaire de ton marché public ou encore l'équipe animation de beta.gouv.fr via le [coaching RH](https://doc.incubateur.net/communaute/travailler-chez-beta.gouv.fr/vie-quotidienne-et-bien-etre/gerer-des-situations-comliquees/coaching-rh-clinique-des-situations-difficiles) si le cas est difficile.
+Pour t'aider dans l'organisation d'un désembarquement tu peux solliciter en fonction des étapes : ton incubateur ou l'entreprise titulaire de ton marché public si le cas est difficile.
 
 Par principe, le·a prestataire est autonome dans le déroulé de son désembarquement. **Pour autant c'est aussi le rôle de l'intrapreneur·e de cadrer et faciliter la gestion du départ.** Tu joues notamment un rôle clé sur les enjeux de communication et lors de [l'échange de sortie](https://docs.numerique.gouv.fr/docs/f0c77425-6df7-41ad-b6bd-cecf643ee158/).
 
@@ -116,7 +116,5 @@ Il leur incombe également la collaboration en bonne intelligence avec le sponso
 _**📣 Point de vigilance : en cas de litige, l'entreprise attributaire du marché est responsable légale. Il est donc nécessaire d'inclure celle-ci dans les échanges et dans le process de décision.**_
 
 ### D'autres personnes et options de ressources dans la communauté
-
-**Solliciter un** [**coaching RH**](https://doc.incubateur.net/communaute/travailler-chez-beta.gouv.fr/vie-quotidienne-et-bien-etre/gerer-des-situations-comliquees/coaching-rh-clinique-des-situations-difficiles) **gratuit**. Ce programme, animé par un coach RH a notamment pour objectif de te donner des **clés concrètes** pour mieux gérer les situations collectives ou individuelles de départ.
 
 **Contacter le** [**groupe de soutien**](https://doc.incubateur.net/communaute/travailler-chez-beta.gouv.fr/vie-quotidienne-et-bien-etre/gerer-des-situations-comliquees/le-groupe-de-soutien#comment-contacter-le-groupe-de-soutien) **:** constitué de membres de la communauté, ses membres sont disponibles pour vous écouter en respectant la confidentialité de votre situation en cas de conflit, mal-être ou souffrance, violence ou harcèlement. Ils sont joignables à l'adresse mail **soutien@beta.gouv.fr** ou individuellement.
