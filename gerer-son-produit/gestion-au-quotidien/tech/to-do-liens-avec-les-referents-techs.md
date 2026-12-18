@@ -2,10 +2,10 @@
 
 Une équipe tech transverse existe au sein de l'incubateur de la DINUM. Son rôle est de s'assurer que les devs de la communauté puissent contribuer dans les meilleurs conditions et dans [le respect des standards beta.gouv.fr.](../../les-standards/)
 
-- [Julien Bouquillon](mailto:julien.bouquillon@beta.gouv.fr) (Responsable technique communauté)
+- [Lilian Saget Lethias](mailto:lilian.sagetlethias@ext.beta.gouv.fr) (CTO communauté)
 - [Stéphane Maniaci](mailto:stephane.maniaci@beta.gouv.fr) (Lead dev, Responsable qualité logicielle)
+- [Maxime Torgue](mailto:maxime.torgue@beta.gouv.fr) (Lead DevOps)
 - [Renaud Durand](mailto:renaud.durand.ext@beta.gouv.fr) (Référent SSI)
-- [Maxime Torgue](mailto:maxime.torgue@beta.gouv.fr) (DevOps)
 
 Chaque fabrique dispose (ou pas) d'un(e) référent tech que vous pouvez solliciter pour vos besoin spécifiques. Ils sont disponibles sur Tchap.
 
