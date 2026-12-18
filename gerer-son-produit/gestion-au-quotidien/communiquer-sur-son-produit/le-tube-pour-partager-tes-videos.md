@@ -22,8 +22,7 @@ Deux options sont possibles selon tes besoins :
 
 * **Créer la chaîne de ton produit**
 
-Si tu souhaites gagner en visibilité et disposer d’une alternative concrète aux plateformes vidéo, tu peux demander à ce qu’on te crée une chaîne. Tu pourras y diffuser l’ensemble de tes contenus : informations, formations et promotions liées à tes produits. Pour cela, il te suffit de contacter [julien.bouquillon](https://app.gitbook.com/u/xBZE5KcW76U8ml6TJXfpwzFuVDq1 "mention")&#x20;
-
+Si tu souhaites gagner en visibilité et disposer d’une alternative concrète aux plateformes vidéo, tu peux demander à ce qu’on te crée une chaîne. Tu pourras y diffuser l’ensemble de tes contenus : informations, formations et promotions liées à tes produits. Pour cela, il te suffit de faire une [Demande OPS depuis ton espace membre](https://espace-membre.beta.gouv.fr/services/ops)
 * **Diffuser tes vidéos via la chaîne** [**beta.gouv.fr**](https://tube.numerique.gouv.fr/c/animation_beta/videos)
 
 Cette option peut s’appliquer si tu as besoin de relayer des vidéos de manière périodique, sans avoir à créer ou entretenir une chaîne. La chaîne [**beta.gouv.fr** ](https://tube.numerique.gouv.fr/c/animation_beta/videos)peut alors être mise à ta disposition. Il te suffit de soumettre ta demande dans le canal [**\~incubateur-com**](https://mattermost.incubateur.net/betagouv/channels/tmp-atteindre-20000-followers-linkedin), et l'équipe transverse de communication publiera ta vidéo.
