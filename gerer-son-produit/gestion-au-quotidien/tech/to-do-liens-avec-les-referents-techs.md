@@ -2,7 +2,7 @@
 
 Une équipe tech transverse existe au sein de l'incubateur de la DINUM. Son rôle est de s'assurer que les devs de la communauté puissent contribuer dans les meilleurs conditions et dans [le respect des standards beta.gouv.fr.](../../les-standards/)
 
-- [Lilian Saget Lethias](mailto:lilian.sagetlethias@ext.beta.gouv.fr) (CTO communauté)
+- [Lilian Saget Lethias](mailto:lilian.sagetlethias@beta.gouv.fr) (CTO communauté)
 - [Stéphane Maniaci](mailto:stephane.maniaci@beta.gouv.fr) (Lead dev, Responsable qualité logicielle)
 - [Maxime Torgue](mailto:maxime.torgue@beta.gouv.fr) (Lead DevOps)
 - [Renaud Durand](mailto:renaud.durand.ext@beta.gouv.fr) (Référent SSI)
